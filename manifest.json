@@ -1,0 +1,11 @@
+{
+  "id": "html-review-workbench",
+  "name": "HTML Review Workbench",
+  "version": "0.1.0",
+  "main": "main.js",
+  "minAppVersion": "1.5.0",
+  "description": "Review local HTML folders in a three-pane workbench with persistent annotations and PDF exports.",
+  "author": "Amelie Schreiber",
+  "authorUrl": "https://github.com/amelie-iska",
+  "isDesktopOnly": true
+}
